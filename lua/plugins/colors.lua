@@ -8,7 +8,7 @@ return {
 	variant = "moon",
 	dark_variant = "moon",
 	styles = {
-	  transparency = true,
+	  -- transparency = true,
 	},
       })
 
